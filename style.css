@@ -1,0 +1,29 @@
+
+.jersey-10-regular {
+  font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bigmain {
+    background-image: url("./passward_app_bg.png"); /* adjust path if needed */
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+  justify-content: center; /* Horizontal centering */
+  align-items: center;  
+}
+
+
+.main{
+    background-color: white;
+      width: 50%;
+  height: 60%;
+
+}
+header{
+font-family: "Jersey 10",sans-serif;
+justify-content: center;
+font-size: 30px;
+}
